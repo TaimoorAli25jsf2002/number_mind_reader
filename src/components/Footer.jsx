@@ -4,7 +4,7 @@ export default function Footer() {
       <p>
         Made with 💜 by <span className="font-semibold">Taimoor Ali</span> |{" "}
         <a
-          href="https://github.com/yourusername/number-mind-reader"
+          href="https://github.com/TaimoorAli25jsf2002/number_mind_reader"
           target="_blank"
           rel="noopener noreferrer"
           className="underline hover:text-yellow-300 transition-colors"
